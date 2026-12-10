@@ -51,7 +51,7 @@
     "@nestjs/typeorm": "^11.0.0",
     "@sentry/nestjs": "^10.77.1",
     "axios": "^1.8.4",
-    "bullmq": "^5.48.1",
+    "bullmq": "^5.58.6",
     "cache-manager": "^6.4.1",
     "cacheable": "^1.8.9",
     "class-transformer": "^0.5.1",
@@ -117,5 +117,10 @@
       "<rootDir>/../jest.setup.ts"
     ],
     "verbose": true
+  },
+  "overrides": {
+    "ethers": {
+      "ws": "8.23.2"
+    }
   }
 }
